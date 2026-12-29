@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Indian Road Signs — Road Safety Heroes</title>
+    <meta
+      name="description"
+      content="Explore 18 interactive Indian road sign flip cards across Mandatory, Cautionary, and Informatory categories."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container nav-bar">
+        <a href="index.html" class="brand" aria-label="Road Safety Heroes home">
+          <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true">
+            <polygon points="12,3 28,3 37,12 37,28 28,37 12,37 3,28 3,12" fill="#1f2428" />
+            <rect x="14" y="8" width="12" height="24" rx="5" fill="#ffffff" />
+            <circle cx="20" cy="14" r="3.2" fill="#c62828" />
+            <circle cx="20" cy="20" r="3.2" fill="#e09f1f" />
+            <circle cx="20" cy="26" r="3.2" fill="#177a4e" />
+          </svg>
+          <span class="brand__name">Road Safety Heroes</span>
+        </a>
+
+        <nav aria-label="Primary navigation">
+          <ul class="nav-links" id="primary-nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="signs.html" class="is-active" aria-current="page">Road Signs</a></li>
+            <li><a href="quiz.html">Safety Quiz</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="quiz.html" class="btn btn--primary btn--sm btn--nav">Take Quiz</a>
+          <button
+            type="button"
+            class="nav-toggle"
+            aria-expanded="false"
+            aria-controls="primary-nav"
+            aria-label="Open navigation menu"
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="17" x2="20" y2="17" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="container page-hero__inner">
+          <div class="meta-line">
+            <span>18 Indian Road Signs</span>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <span>3 Official Categories</span>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <span>Interactive Flip Cards</span>
+          </div>
+          <h1>Indian Road Sign Library</h1>
+          <p>
+            Click, tap, or press Enter on any sign card to flip it over and learn its meaning, why
+            it matters, what you should do as a student, and where you might see it.
+          </p>
+        </div>
+      </section>
+
+      <div class="road-divider" aria-hidden="true"></div>
+
+      <section class="section" aria-labelledby="library-heading">
+        <div class="container">
+          <h2 id="library-heading" class="visually-hidden">Browse and filter Indian road signs</h2>
+
+          <div class="signs-toolbar" role="search" aria-label="Filter and search road signs">
+            <div class="filter-group" role="group" aria-label="Category filters">
+              <button type="button" class="filter-btn is-active" data-filter="All" aria-pressed="true">
+                All Signs (18)
+              </button>
+              <button type="button" class="filter-btn" data-filter="Mandatory" aria-pressed="false">
+                Mandatory (6)
+              </button>
+              <button type="button" class="filter-btn" data-filter="Cautionary" aria-pressed="false">
+                Cautionary (6)
+              </button>
+              <button type="button" class="filter-btn" data-filter="Informatory" aria-pressed="false">
+                Informatory (6)
+              </button>
+            </div>
+
+            <div class="search-controls">
+              <div class="search-field">
+                <label for="sign-search" class="visually-hidden">Search road signs by name or meaning</label>
+                <svg class="search-field__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7" />
+                  <line x1="20" y1="20" x2="16.2" y2="16.2" />
+                </svg>
+                <input
+                  type="search"
+                  id="sign-search"
+                  class="search-input"
+                  placeholder="Search signs (e.g. school, bus, stop)"
+                  autocomplete="off"
+                />
+              </div>
+              <button type="button" class="btn btn--secondary btn--sm" id="reset-filters-btn">
+                Reset Filters
+              </button>
+            </div>
+          </div>
+
+          <div class="signs-summary">
+            <span id="signs-count" class="tabular" aria-live="polite">
+              Showing 18 of 18 signs · all categories
+            </span>
+            <div class="signs-legend">
+              <span>Mandatory: Circle / Octagon</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span>Cautionary: Red Triangle</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span>Informatory: Blue Rectangle</span>
+            </div>
+          </div>
+
+          <div class="signs-grid" id="signs-grid">
+            <noscript>
+              <p>Please enable JavaScript to browse and flip the interactive road sign cards.</p>
+            </noscript>
+          </div>
+
+          <div style="margin-top: 40px; text-align: center;">
+            <p style="margin-bottom: 14px;">Ready to test how many signs you remember?</p>
+            <a href="quiz.html" class="btn btn--primary">Take the 15-Question Quiz</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">
+              <svg width="28" height="28" viewBox="0 0 40 40" aria-hidden="true">
+                <polygon points="12,3 28,3 37,12 37,28 28,37 12,37 3,28 3,12" fill="#f7f5f0" />
+                <rect x="14" y="8" width="12" height="24" rx="5" fill="#1f2428" />
+                <circle cx="20" cy="14" r="3.2" fill="#c62828" />
+                <circle cx="20" cy="20" r="3.2" fill="#e09f1f" />
+                <circle cx="20" cy="26" r="3.2" fill="#177a4e" />
+              </svg>
+              <span>Road Safety Heroes</span>
+            </div>
+            <p class="footer-about">
+              An educational campaign helping school students build confident, safe habits on Indian
+              roads through visual signs, practical drills, and interactive quizzes.
+            </p>
+          </div>
+
+          <ul class="footer-nav" aria-label="Footer navigation">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="signs.html">Road Signs</a></li>
+            <li><a href="quiz.html">Safety Quiz</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-credits" aria-label="Project credits">
+          <div class="footer-credit-item">CMR School, Kundapally</div>
+          <div class="footer-credit-item">Powered by Oroindia.com</div>
+        </div>
+      </div>
+    </footer>
+
+    <button
+      type="button"
+      id="back-to-top"
+      class="back-to-top"
+      aria-label="Back to top"
+    >
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="18 15 12 9 6 15" />
+      </svg>
+    </button>
+  </body>
+</html>

@@ -1,0 +1,628 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Road Safety Heroes — Learn, Practice, Stay Safe</title>
+    <meta
+      name="description"
+      content="Road Safety Heroes teaches school students Indian road signs, traffic rules, interactive safety drills, and quizzes."
+    />
+    <meta property="og:title" content="Road Safety Heroes" />
+    <meta
+      property="og:description"
+      content="Interactive road safety education for school students by CMR School, Kundapally and Powered by Oroindia.com."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container nav-bar">
+        <a href="index.html" class="brand" aria-label="Road Safety Heroes home">
+          <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true">
+            <polygon points="12,3 28,3 37,12 37,28 28,37 12,37 3,28 3,12" fill="#1f2428" />
+            <rect x="14" y="8" width="12" height="24" rx="5" fill="#ffffff" />
+            <circle cx="20" cy="14" r="3.2" fill="#c62828" />
+            <circle cx="20" cy="20" r="3.2" fill="#e09f1f" />
+            <circle cx="20" cy="26" r="3.2" fill="#177a4e" />
+          </svg>
+          <span class="brand__name">Road Safety Heroes</span>
+        </a>
+
+        <nav aria-label="Primary navigation">
+          <ul class="nav-links" id="primary-nav">
+            <li><a href="index.html" class="is-active" aria-current="page">Home</a></li>
+            <li><a href="signs.html">Road Signs</a></li>
+            <li><a href="quiz.html">Safety Quiz</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="quiz.html" class="btn btn--primary btn--sm btn--nav">Take Quiz</a>
+          <button
+            type="button"
+            class="nav-toggle"
+            aria-expanded="false"
+            aria-controls="primary-nav"
+            aria-label="Open navigation menu"
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="17" x2="20" y2="17" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero Section -->
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="container hero__grid">
+          <div class="hero__content">
+            <span class="hero__kicker">School Road Safety Education Campaign</span>
+            <h1 id="hero-heading" class="hero__title">
+              <span>Be Alert. Be Safe.</span>
+              <span class="hero__accent">Be a Road Safety Hero.</span>
+            </h1>
+            <p class="hero__text">
+              Every safe trip to school begins with small, smart habits. Learn Indian road signs,
+              understand traffic signals, practise real-world crossing drills, and test your skills
+              with our student safety quiz.
+            </p>
+            <div class="hero__actions">
+              <a href="signs.html" class="btn btn--primary">Explore Road Signs</a>
+              <a href="quiz.html" class="btn btn--secondary">Take the Safety Quiz</a>
+            </div>
+            <div class="meta-line hero__meta">
+              <span>18 Indian Road Signs</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span>6 Interactive Safety Drills</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span>15 Quiz Questions</span>
+            </div>
+          </div>
+
+          <figure class="hero__visual" aria-label="Illustration of schoolchildren safely crossing a zebra crossing near a traffic signal and school road signs">
+            <svg
+              class="hero__svg"
+              viewBox="0 0 600 400"
+              role="img"
+              aria-labelledby="hero-svg-title hero-svg-desc"
+            >
+              <title id="hero-svg-title">Schoolchildren safely using a zebra crossing</title>
+              <desc id="hero-svg-desc">
+                An illustrated Indian school road scene showing a school building, green trees,
+                a red amber green traffic signal, a School Ahead warning triangle, a blue
+                Pedestrian Crossing sign, white zebra stripes across asphalt, three schoolchildren
+                crossing safely with backpacks, and a student waiting beside a bicycle wearing a helmet.
+              </desc>
+
+              <!-- Sky -->
+              <rect x="0" y="0" width="600" height="250" fill="#e8f1fa" />
+              <circle cx="515" cy="64" r="34" fill="#f7d784" />
+              <path d="M90 68c0-10 8-18 18-18 3-11 13-19 26-19 14 0 26 10 28 24 8 2 14 9 14 17H90z" fill="#ffffff" />
+              <path d="M350 58c0-8 7-15 15-15 3-9 11-15 21-15 12 0 21 8 23 19 6 1 11 7 11 14H350z" fill="#ffffff" />
+
+              <!-- Distant School Building -->
+              <rect x="34" y="128" width="212" height="92" fill="#f3ede0" stroke="#1f2428" stroke-width="2" />
+              <rect x="26" y="118" width="228" height="14" rx="2" fill="#c62828" stroke="#1f2428" stroke-width="2" />
+              <!-- School Signboard -->
+              <rect x="92" y="138" width="96" height="24" rx="3" fill="#1358a6" />
+              <text x="140" y="155" text-anchor="middle" fill="#ffffff" font-family="Avenir Next, Segoe UI, sans-serif" font-size="13" font-weight="800" letter-spacing="1.2">SCHOOL</text>
+              <!-- Windows & Gate -->
+              <rect x="52" y="152" width="26" height="28" rx="2" fill="#c9dff4" stroke="#1f2428" stroke-width="1.6" />
+              <rect x="202" y="152" width="26" height="28" rx="2" fill="#c9dff4" stroke="#1f2428" stroke-width="1.6" />
+              <rect x="116" y="176" width="48" height="44" fill="#1f2428" />
+              <line x1="140" y1="176" x2="140" y2="220" stroke="#f3ede0" stroke-width="2" />
+
+              <!-- Trees -->
+              <rect x="278" y="182" width="12" height="42" fill="#6b4f3a" />
+              <circle cx="284" cy="158" r="28" fill="#1f8a58" />
+              <circle cx="264" cy="168" r="18" fill="#177a4e" />
+              <circle cx="304" cy="168" r="18" fill="#239660" />
+
+              <rect x="536" y="184" width="12" height="40" fill="#6b4f3a" />
+              <circle cx="542" cy="156" r="30" fill="#177a4e" />
+              <circle cx="520" cy="168" r="18" fill="#1f8a58" />
+
+              <!-- Back Footpath & Curb -->
+              <rect x="0" y="218" width="600" height="26" fill="#e0dbd0" />
+              <line x1="0" y1="218" x2="600" y2="218" stroke="#b9b2a4" stroke-width="2" />
+              <!-- Painted Indian black/white curb blocks -->
+              <rect x="0" y="242" width="50" height="9" fill="#1f2428" />
+              <rect x="50" y="242" width="50" height="9" fill="#f6f4ee" />
+              <rect x="100" y="242" width="50" height="9" fill="#1f2428" />
+              <rect x="150" y="242" width="50" height="9" fill="#f6f4ee" />
+              <rect x="200" y="242" width="50" height="9" fill="#1f2428" />
+              <rect x="250" y="242" width="50" height="9" fill="#f6f4ee" />
+              <rect x="300" y="242" width="50" height="9" fill="#1f2428" />
+              <rect x="350" y="242" width="50" height="9" fill="#f6f4ee" />
+              <rect x="400" y="242" width="50" height="9" fill="#1f2428" />
+              <rect x="450" y="242" width="50" height="9" fill="#f6f4ee" />
+              <rect x="500" y="242" width="50" height="9" fill="#1f2428" />
+              <rect x="550" y="242" width="50" height="9" fill="#f6f4ee" />
+
+              <!-- Asphalt Road -->
+              <rect x="0" y="251" width="600" height="114" fill="#2f353b" />
+              <!-- Lane dashed markings -->
+              <line x1="18" y1="308" x2="155" y2="308" stroke="#f6f4ee" stroke-width="5" stroke-dasharray="26 20" />
+              <line x1="422" y1="308" x2="585" y2="308" stroke="#f6f4ee" stroke-width="5" stroke-dasharray="26 20" />
+
+              <!-- Stop Line -->
+              <rect x="172" y="258" width="9" height="98" fill="#ffffff" />
+
+              <!-- Zebra Crossing Stripes -->
+              <rect x="202" y="256" width="176" height="14" rx="2" fill="#f7f5f0" />
+              <rect x="202" y="279" width="176" height="14" rx="2" fill="#f7f5f0" />
+              <rect x="202" y="302" width="176" height="14" rx="2" fill="#f7f5f0" />
+              <rect x="202" y="325" width="176" height="14" rx="2" fill="#f7f5f0" />
+              <rect x="202" y="348" width="176" height="12" rx="2" fill="#f7f5f0" />
+
+              <!-- Foreground Footpath -->
+              <rect x="0" y="365" width="600" height="35" fill="#d8d2c5" />
+              <line x1="0" y1="365" x2="600" y2="365" stroke="#1f2428" stroke-width="2" />
+
+              <!-- Traffic Signal Pole (Left) -->
+              <rect x="336" y="138" width="8" height="106" fill="#474f56" />
+              <rect x="322" y="76" width="36" height="72" rx="7" fill="#1f2428" stroke="#0e1114" stroke-width="2" />
+              <circle cx="340" cy="94" r="8" fill="#e53935" />
+              <circle cx="340" cy="112" r="8" fill="#705818" />
+              <circle cx="340" cy="130" r="8" fill="#204f36" />
+
+              <!-- School Ahead Triangular Sign -->
+              <rect x="404" y="156" width="6" height="86" fill="#474f56" />
+              <polygon points="407,98 440,156 374,156" fill="#ffffff" stroke="#c62828" stroke-width="6.5" stroke-linejoin="round" />
+              <circle cx="403" cy="130" r="3.5" fill="#1f2428" />
+              <path d="M403 134l-4 10 5 4-2 6M403 136l7 4-3 8" fill="none" stroke="#1f2428" stroke-width="2.6" stroke-linecap="round" />
+              <circle cx="416" cy="133" r="3" fill="#1f2428" />
+              <path d="M416 137l-3 9 4 4" fill="none" stroke="#1f2428" stroke-width="2.3" stroke-linecap="round" />
+
+              <!-- Blue Pedestrian Crossing Sign -->
+              <rect x="164" y="166" width="6" height="76" fill="#474f56" />
+              <rect x="142" y="122" width="50" height="50" rx="6" fill="#1358a6" stroke="#1f2428" stroke-width="1.5" />
+              <rect x="149" y="129" width="36" height="36" rx="3" fill="#ffffff" />
+              <circle cx="168" cy="138" r="3.5" fill="#1f2428" />
+              <path d="M168 142l-2 10-5 7M166 152l6 4 2 4M167 145l-6 4M168 145l6 4" fill="none" stroke="#1f2428" stroke-width="2.6" stroke-linecap="round" />
+
+              <!-- Student 1 Crossing (Center-left) -->
+              <g transform="translate(232,262)">
+                <rect x="-12" y="22" width="12" height="22" rx="4" fill="#c62828" />
+                <circle cx="4" cy="10" r="9.5" fill="#e8b893" stroke="#1f2428" stroke-width="1.8" />
+                <path d="M-5 8c1-7 17-8 18 1" fill="#1f2428" />
+                <rect x="-5" y="20" width="18" height="28" rx="4" fill="#1358a6" stroke="#1f2428" stroke-width="1.8" />
+                <line x1="-1" y1="48" x2="-6" y2="70" stroke="#1f2428" stroke-width="5.5" stroke-linecap="round" />
+                <line x1="9" y1="48" x2="14" y2="70" stroke="#1f2428" stroke-width="5.5" stroke-linecap="round" />
+                <line x1="12" y1="26" x2="21" y2="38" stroke="#e8b893" stroke-width="4.5" stroke-linecap="round" />
+              </g>
+
+              <!-- Student 2 Crossing (Center) -->
+              <g transform="translate(288,244)">
+                <rect x="-12" y="22" width="12" height="22" rx="4" fill="#e09f1f" />
+                <circle cx="4" cy="10" r="9" fill="#d9a17a" stroke="#1f2428" stroke-width="1.8" />
+                <path d="M-5 9c1-8 17-8 18 1" fill="#1f2428" />
+                <rect x="-5" y="20" width="18" height="24" rx="4" fill="#177a4e" stroke="#1f2428" stroke-width="1.8" />
+                <path d="M-6 44h20l3 11H-9z" fill="#1f2428" />
+                <line x1="-1" y1="55" x2="-6" y2="74" stroke="#1f2428" stroke-width="5" stroke-linecap="round" />
+                <line x1="9" y1="55" x2="14" y2="74" stroke="#1f2428" stroke-width="5" stroke-linecap="round" />
+              </g>
+
+              <!-- Student 3 Crossing (Right of zebra) -->
+              <g transform="translate(338,274)">
+                <rect x="-10" y="18" width="10" height="19" rx="3" fill="#177a4e" />
+                <circle cx="4" cy="9" r="8.2" fill="#e8b893" stroke="#1f2428" stroke-width="1.8" />
+                <path d="M-4 8c1-6 15-7 16 1" fill="#1f2428" />
+                <rect x="-4" y="18" width="16" height="24" rx="3" fill="#c62828" stroke="#1f2428" stroke-width="1.8" />
+                <line x1="0" y1="42" x2="-4" y2="62" stroke="#1f2428" stroke-width="5" stroke-linecap="round" />
+                <line x1="8" y1="42" x2="12" y2="62" stroke="#1f2428" stroke-width="5" stroke-linecap="round" />
+              </g>
+
+              <!-- Safe Cyclist with Helmet Waiting on Footpath (Right) -->
+              <g transform="translate(465,172)">
+                <!-- Bicycle -->
+                <circle cx="0" cy="60" r="16" fill="none" stroke="#1f2428" stroke-width="4" />
+                <circle cx="46" cy="60" r="16" fill="none" stroke="#1f2428" stroke-width="4" />
+                <polyline points="0,60 18,36 46,60 36,28 18,36 22,60 0,60" fill="none" stroke="#e09f1f" stroke-width="4" stroke-linejoin="round" />
+                <line x1="34" y1="24" x2="46" y2="24" stroke="#1f2428" stroke-width="4" stroke-linecap="round" />
+                <!-- Cyclist with Green Helmet -->
+                <circle cx="20" cy="6" r="8.5" fill="#d9a17a" stroke="#1f2428" stroke-width="1.8" />
+                <path d="M10 6a10 10 0 0 1 20 0z" fill="#177a4e" stroke="#1f2428" stroke-width="1.8" />
+                <rect x="13" y="16" width="15" height="22" rx="4" fill="#ffffff" stroke="#1f2428" stroke-width="1.8" />
+                <line x1="25" y1="22" x2="36" y2="26" stroke="#1f2428" stroke-width="3.6" stroke-linecap="round" />
+              </g>
+
+              <!-- Waiting Car behind Stop Line -->
+              <g transform="translate(52,258)">
+                <rect x="0" y="18" width="96" height="32" rx="7" fill="#c62828" stroke="#1f2428" stroke-width="2" />
+                <path d="M16 18l12-16h40l14 16z" fill="#e8f0fa" stroke="#1f2428" stroke-width="2" />
+                <circle cx="22" cy="50" r="10" fill="#1f2428" />
+                <circle cx="22" cy="50" r="4" fill="#d8d3c8" />
+                <circle cx="74" cy="50" r="10" fill="#1f2428" />
+                <circle cx="74" cy="50" r="4" fill="#d8d3c8" />
+                <rect x="86" y="25" width="8" height="8" rx="2" fill="#f7d784" />
+              </g>
+            </svg>
+            <figcaption class="hero__caption">
+              <span>Safe crossing zone: red light stops vehicles while students cross on zebra stripes.</span>
+              <span class="signal-dots" aria-hidden="true">
+                <span class="dot-r"></span>
+                <span class="dot-a"></span>
+                <span class="dot-g"></span>
+              </span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <div class="road-divider" aria-hidden="true"></div>
+
+      <!-- Road Safety Facts (No Invented Numbers) -->
+      <section class="section" aria-labelledby="facts-heading">
+        <div class="container">
+          <div class="section-header">
+            <span class="kicker">Why It Matters</span>
+            <h2 id="facts-heading">Key Road Safety Facts Every Student Should Know</h2>
+            <p class="section-lead">
+              Roads are shared spaces. Understanding how visibility, speed, and signals work helps
+              every walker, cyclist, and passenger stay protected.
+            </p>
+          </div>
+
+          <div class="facts-grid">
+            <article class="fact-card fact-card--red">
+              <span class="fact-card__label">Stopping Distance</span>
+              <h3>Vehicles Cannot Stop Instantly</h3>
+              <p>
+                Even when a driver presses the brake right away, a car, bus, or scooter still rolls
+                forward before coming to a complete halt—especially on wet roads.
+              </p>
+            </article>
+
+            <article class="fact-card fact-card--amber">
+              <span class="fact-card__label">Driver Blind Spots</span>
+              <h3>Large Vehicles Have Hidden Zones</h3>
+              <p>
+                Drivers inside school buses and trucks cannot see children standing directly in
+                front of the bumper, right behind the vehicle, or closely beside the rear wheels.
+              </p>
+            </article>
+
+            <article class="fact-card fact-card--green">
+              <span class="fact-card__label">Protective Gear</span>
+              <h3>Helmets and Belts Save Lives</h3>
+              <p>
+                A properly buckled helmet shields your head during a fall, and seat belts hold
+                passengers safely in place during sudden stops in both front and rear seats.
+              </p>
+            </article>
+
+            <article class="fact-card fact-card--blue">
+              <span class="fact-card__label">Visibility</span>
+              <h3>Being Seen Keeps You Safer</h3>
+              <p>
+                Light-coloured clothes, reflective strips on school bags, and working cycle
+                reflectors help drivers spot you earlier at dawn, dusk, and during heavy rain.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Learn the Basics -->
+      <section class="section section--surface" aria-labelledby="basics-heading">
+        <div class="container">
+          <div class="section-header">
+            <span class="kicker kicker--blue">Core Topics</span>
+            <h2 id="basics-heading">Learn the Basics</h2>
+            <p class="section-lead">
+              Six everyday road safety skills designed for students commuting on foot, by cycle,
+              by school bus, or by family vehicle.
+            </p>
+          </div>
+
+          <div class="basics-grid">
+            <article class="basic-card">
+              <div class="basic-card__icon" aria-hidden="true">
+                <svg width="34" height="34" viewBox="0 0 40 40">
+                  <rect x="11" y="3" width="18" height="34" rx="5" fill="#1f2428" />
+                  <circle cx="20" cy="11" r="4" fill="#c62828" />
+                  <circle cx="20" cy="20" r="4" fill="#e09f1f" />
+                  <circle cx="20" cy="29" r="4" fill="#177a4e" />
+                </svg>
+              </div>
+              <h3>Traffic Signals</h3>
+              <p>
+                Red means stop completely, amber means slow down and prepare to stop, and green
+                means proceed only when the crossing path is clear.
+              </p>
+              <p class="basic-card__tip">Wait for the walk signal before stepping off the kerb.</p>
+            </article>
+
+            <article class="basic-card">
+              <div class="basic-card__icon" aria-hidden="true">
+                <svg width="34" height="34" viewBox="0 0 40 40">
+                  <circle cx="21" cy="8" r="3.6" fill="#1f2428" />
+                  <path d="M21 12l-3 10-6 9M18 22l7 4 3 7M19 15l-6 4M21 14l6 5" fill="none" stroke="#1f2428" stroke-width="2.8" stroke-linecap="round" />
+                  <rect x="5" y="33" width="6" height="4" fill="#1358a6" />
+                  <rect x="14" y="33" width="6" height="4" fill="#1358a6" />
+                  <rect x="23" y="33" width="6" height="4" fill="#1358a6" />
+                  <rect x="31" y="33" width="4" height="4" fill="#1358a6" />
+                </svg>
+              </div>
+              <h3>Pedestrian Safety</h3>
+              <p>
+                Stick to footpaths, stay away from the road edge, and cross only at zebra crossings
+                or pedestrian bridges with full attention.
+              </p>
+              <p class="basic-card__tip">Look right, left, and right again before crossing.</p>
+            </article>
+
+            <article class="basic-card">
+              <div class="basic-card__icon" aria-hidden="true">
+                <svg width="34" height="34" viewBox="0 0 40 40">
+                  <path d="M6 22a14 14 0 0 1 28 0v4H6z" fill="#177a4e" stroke="#1f2428" stroke-width="2" />
+                  <path d="M12 26l4 9h8l4-9" fill="none" stroke="#1f2428" stroke-width="2.4" stroke-linejoin="round" />
+                  <rect x="17" y="32" width="6" height="4" rx="1" fill="#e09f1f" />
+                </svg>
+              </div>
+              <h3>Helmet Safety</h3>
+              <p>
+                Whether riding a bicycle or sitting pillion on a two-wheeler, wear a snug, properly
+                sized helmet every single time—even for short rides.
+              </p>
+              <p class="basic-card__tip">Always clip and tighten the chin strap.</p>
+            </article>
+
+            <article class="basic-card">
+              <div class="basic-card__icon" aria-hidden="true">
+                <svg width="34" height="34" viewBox="0 0 40 40">
+                  <rect x="6" y="6" width="28" height="28" rx="6" fill="#ece8df" stroke="#1f2428" stroke-width="2" />
+                  <line x1="9" y1="31" x2="31" y2="9" stroke="#c62828" stroke-width="6" stroke-linecap="round" />
+                  <rect x="15" y="18" width="10" height="8" rx="2" fill="#1f2428" />
+                </svg>
+              </div>
+              <h3>Seat Belt Safety</h3>
+              <p>
+                Seat belts protect everyone inside a car or van—in both front and back seats—by
+                holding you steady during sudden braking.
+              </p>
+              <p class="basic-card__tip">Buckle up before the vehicle begins moving.</p>
+            </article>
+
+            <article class="basic-card">
+              <div class="basic-card__icon" aria-hidden="true">
+                <svg width="34" height="34" viewBox="0 0 40 40">
+                  <polygon points="20,4 36,33 4,33" fill="#ffffff" stroke="#c62828" stroke-width="4" stroke-linejoin="round" />
+                  <line x1="20" y1="15" x2="20" y2="24" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round" />
+                  <circle cx="20" cy="28.5" r="2" fill="#1f2428" />
+                </svg>
+              </div>
+              <h3>Road Signs</h3>
+              <p>
+                Indian road signs use clear shapes: circles and octagons give rules, triangles give
+                warnings, and blue rectangles share useful information.
+              </p>
+              <p class="basic-card__tip"><a href="signs.html">Explore all 18 signs →</a></p>
+            </article>
+
+            <article class="basic-card">
+              <div class="basic-card__icon" aria-hidden="true">
+                <svg width="34" height="34" viewBox="0 0 40 40">
+                  <circle cx="10" cy="27" r="7" fill="none" stroke="#1f2428" stroke-width="2.6" />
+                  <circle cx="30" cy="27" r="7" fill="none" stroke="#1f2428" stroke-width="2.6" />
+                  <polyline points="10,27 18,15 30,27 25,12 18,15 19,27 10,27" fill="none" stroke="#e09f1f" stroke-width="2.8" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3>Safe Cycling</h3>
+              <p>
+                Ride single file on the left side of the road, check your brakes and bell regularly,
+                and give clear hand signals before turning.
+              </p>
+              <p class="basic-card__tip">Keep both hands ready near the brakes.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Essential Safety Rules -->
+      <section class="section" aria-labelledby="rules-heading">
+        <div class="container">
+          <div class="section-header">
+            <span class="kicker">Golden Habits</span>
+            <h2 id="rules-heading">Six Essential Road Safety Rules</h2>
+            <p class="section-lead">
+              Keep these rules in mind every morning and afternoon when travelling between home,
+              school, and play areas.
+            </p>
+          </div>
+
+          <div class="rules-board">
+            <div class="rules-board__header">
+              <h3>Student Road Safety Checklist</h3>
+              <span class="rules-board__sub">Rules 01 to 06 · Daily Commute Guide</span>
+            </div>
+            <div class="rules-grid">
+              <div class="rule-item">
+                <span class="rule-num" aria-hidden="true">01</span>
+                <div>
+                  <h3>Stop, Look Right, Left, and Right Again</h3>
+                  <p>Always pause behind the kerb before crossing and make sure approaching traffic stops completely.</p>
+                </div>
+              </div>
+              <div class="rule-item">
+                <span class="rule-num" aria-hidden="true">02</span>
+                <div>
+                  <h3>Use Zebra Crossings and Signals</h3>
+                  <p>Walk straight across marked crossings, pedestrian subways, or foot overbridges instead of cutting across lanes.</p>
+                </div>
+              </div>
+              <div class="rule-item">
+                <span class="rule-num" aria-hidden="true">03</span>
+                <div>
+                  <h3>Never Run or Play on the Road</h3>
+                  <p>Keep ball games, chasing, and racing inside playgrounds and parks—never along streets or near gates.</p>
+                </div>
+              </div>
+              <div class="rule-item">
+                <span class="rule-num" aria-hidden="true">04</span>
+                <div>
+                  <h3>Put Away Distractions</h3>
+                  <p>Do not look at phones or wear earphones while walking near traffic or crossing busy junctions.</p>
+                </div>
+              </div>
+              <div class="rule-item">
+                <span class="rule-num" aria-hidden="true">05</span>
+                <div>
+                  <h3>Wait Calmly for Buses</h3>
+                  <p>Stand in a queue behind the kerb, wait until the bus stops fully, and never cross right in front of or behind it.</p>
+                </div>
+              </div>
+              <div class="rule-item">
+                <span class="rule-num" aria-hidden="true">06</span>
+                <div>
+                  <h3>Always Buckle Up and Fasten Your Helmet</h3>
+                  <p>Wear seat belts in every car seat and fasten your helmet strap snugly before every bicycle or two-wheeler ride.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="road-divider road-divider--amber" aria-hidden="true"></div>
+
+      <!-- REQUIRED INTERACTIVE FEATURE: Safety Drill ("Think Fast. Act Safe.") -->
+      <section class="section section--muted" id="safety-drill" aria-labelledby="drill-heading">
+        <div class="container">
+          <div class="section-header">
+            <span class="kicker">Interactive Safety Drill</span>
+            <h2 id="drill-heading">Think Fast. Act Safe.</h2>
+            <p class="section-lead">
+              Practise real-world decisions students face on Indian roads. Pick the safest action
+              for each situation and read why it keeps you safe.
+            </p>
+          </div>
+
+          <div class="drill-shell">
+            <div class="drill-topbar">
+              <span id="drill-step-label" class="tabular">Scenario 1 of 6</span>
+              <span id="drill-score-label" class="tabular">Safe choices: 0 / 6</span>
+            </div>
+            <div class="drill-progress-track" aria-hidden="true">
+              <div class="drill-progress-fill" id="drill-progress-fill"></div>
+            </div>
+            <div class="drill-body" id="drill-app">
+              <noscript>
+                <p>Please enable JavaScript in your browser to play the interactive safety drill.</p>
+              </noscript>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Daily Safety Challenge -->
+      <section class="section" aria-labelledby="challenge-heading">
+        <div class="container">
+          <div class="section-header">
+            <span class="kicker kicker--green">Daily Practice</span>
+            <h2 id="challenge-heading">Daily Safety Challenge</h2>
+            <p class="section-lead">
+              Turn knowledge into habit with one practical road safety mission each day of the week.
+            </p>
+          </div>
+
+          <div class="challenge-card" id="daily-challenge-card">
+            <div>
+              <span class="challenge-day" id="challenge-day">Day 1 Challenge · Practice today</span>
+              <h3 id="challenge-title">The Look-Right-Left-Right Pledge</h3>
+              <p id="challenge-summary">
+                Before every single road crossing today, pause at the kerb and turn your head fully
+                right, left, and right again.
+              </p>
+              <ol class="challenge-steps" id="challenge-steps">
+                <li>Stand one step back from the edge of the road.</li>
+                <li>Put phones, toys, and earphones away before stepping off.</li>
+                <li>Wait until you have a clear view and approaching vehicles stop.</li>
+              </ol>
+            </div>
+
+            <div class="challenge-panel">
+              <p class="challenge-status" id="challenge-status" aria-live="polite">
+                Ready to try this challenge today?
+              </p>
+              <button
+                type="button"
+                class="btn btn--green"
+                id="challenge-complete-btn"
+                aria-pressed="false"
+              >
+                Mark Challenge Complete
+              </button>
+              <div class="challenge-controls">
+                <button type="button" class="btn btn--secondary btn--sm" id="challenge-prev-btn">
+                  Previous Day
+                </button>
+                <button type="button" class="btn btn--secondary btn--sm" id="challenge-next-btn">
+                  Next Day
+                </button>
+              </div>
+              <span class="challenge-streak" id="challenge-count">Challenges completed: 0 of 7</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">
+              <svg width="28" height="28" viewBox="0 0 40 40" aria-hidden="true">
+                <polygon points="12,3 28,3 37,12 37,28 28,37 12,37 3,28 3,12" fill="#f7f5f0" />
+                <rect x="14" y="8" width="12" height="24" rx="5" fill="#1f2428" />
+                <circle cx="20" cy="14" r="3.2" fill="#c62828" />
+                <circle cx="20" cy="20" r="3.2" fill="#e09f1f" />
+                <circle cx="20" cy="26" r="3.2" fill="#177a4e" />
+              </svg>
+              <span>Road Safety Heroes</span>
+            </div>
+            <p class="footer-about">
+              An educational campaign helping school students build confident, safe habits on Indian
+              roads through visual signs, practical drills, and interactive quizzes.
+            </p>
+          </div>
+
+          <ul class="footer-nav" aria-label="Footer navigation">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="signs.html">Road Signs</a></li>
+            <li><a href="quiz.html">Safety Quiz</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-credits" aria-label="Project credits">
+          <div class="footer-credit-item">CMR School, Kundapally</div>
+          <div class="footer-credit-item">Powered by Oroindia.com</div>
+        </div>
+      </div>
+    </footer>
+
+    <button
+      type="button"
+      id="back-to-top"
+      class="back-to-top"
+      aria-label="Back to top"
+    >
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="18 15 12 9 6 15" />
+      </svg>
+    </button>
+  </body>
+</html>
